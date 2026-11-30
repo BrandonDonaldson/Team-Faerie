@@ -134511,6 +134511,113 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
+--- !u!1001 &1066073933
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1234981676839070294, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_EdgeRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_Name
+      value: Rat-Enemy-Temp_0 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_TagString
+      value: Rat
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: HP
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: MP
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: damage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: InterfaceRef
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: fightDialogue
+      value: You strike the rat for|You strike the rat for|You strike the rat for
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: magicDialogue
+      value: You blast the rat with [GENERIC MAGIC] for|You blast the rat with [GENERIC
+        MAGIC] for|You blast the rat with [GENERIC MAGIC] for
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: actionDialogue
+      value: This is a rat (that may or may not be infected with the bubonic plague).|*squeak
+        squeak*|I don't know what you're trying to do, but it clearly didn't work.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: initialDialogue
+      value: '*squeak squeak*'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8033891244443224388, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 1938601605}
+  m_SourcePrefab: {fileID: 100100000, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
 --- !u!4 &1066183342 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
@@ -211686,6 +211793,43 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
   m_PrefabInstance: {fileID: 1706935957}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1938601603 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
+  m_PrefabInstance: {fileID: 1066073933}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1938601605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1938601603}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5c2b64ec621a9c4799cd377df4b9128, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InterfaceRef: {fileID: 1509131347}
+  collider: {fileID: 0}
+  mask:
+    serializedVersion: 2
+    m_Bits: 0
+  initialDialogue: Do you know how to get to Long Island?
+  fightDialogue: You strike the rat for|You strike the rat for|You strike the rat
+    for
+  magicDialogue: You blast the rat with [GENERIC MAGIC] for|You blast the rat with
+    [GENERIC MAGIC] for|You blast the rat with [GENERIC MAGIC] for
+  actionDialogue: This is a rat (that may or may not be infected with the bubonic
+    plague).|*squeak squeak*|I don't know what you're trying to do, but it clearly
+    didn't work.
+  HPImage: {fileID: 1002348504}
+  MPImage: {fileID: 451300422}
+  HP: 10
+  MP: 0
+  MaxHP: 10
+  MaxMP: 1
+  damage: 2
 --- !u!1001 &1938651606
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -230369,6 +230513,7 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 2852567356210660794}
   - {fileID: 8313517189232229356}
+  - {fileID: 1066073933}
   - {fileID: 131148307895654598}
   - {fileID: 1180333403}
   - {fileID: 1771234137}
