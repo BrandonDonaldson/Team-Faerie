@@ -2591,6 +2591,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
   m_PrefabInstance: {fileID: 1214859184}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &43436347 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7722267198990659941, guid: 544a3c86de509da4b9598ab0f0fc1ae3, type: 3}
+  m_PrefabInstance: {fileID: 131148307895654598}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &44079186 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
@@ -9577,6 +9582,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
+--- !u!4 &223458914 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+  m_PrefabInstance: {fileID: 1947911133}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &223781809
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14893,7 +14903,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1046387193}
     m_Modifications:
     - target: {fileID: 3353219152928045908, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_Name
@@ -14901,15 +14911,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.9146996
+      value: -7.085047
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -15.334006
+      value: 6.5903788
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.8233406
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalRotation.w
@@ -14939,6 +14949,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: puzzleRef
+      value: 
+      objectReference: {fileID: 1046387192}
     - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: InterfaceRef
       value: 
@@ -71241,6 +71255,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8340323525569944573, guid: 52ee6887f43f33d4ebcb63047075df7b, type: 3}
   m_PrefabInstance: {fileID: 1487733553}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &968585041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+  m_PrefabInstance: {fileID: 1458928755}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &969062089 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
@@ -74434,6 +74453,61 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
+--- !u!1 &1046387191
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1046387193}
+  - component: {fileID: 1046387192}
+  m_Layer: 0
+  m_Name: PillarPuzzleManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1046387192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046387191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2cc8ece5e4db224e9b28f434813fa51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InterfaceRef: {fileID: 1509131347}
+  ElementRef: {fileID: 0}
+  type: 0
+  obstacleRef: {fileID: 43436347}
+  solved: 0
+  objectsInList: 0
+  exists: 0
+  code: 000
+--- !u!4 &1046387193
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046387191}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.0850465, y: -9.590379, z: -0.8233406}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1456899812}
+  - {fileID: 968585041}
+  - {fileID: 223458914}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1047513665 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
@@ -91492,6 +91566,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
   m_PrefabInstance: {fileID: 1962670721}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1456899812 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+  m_PrefabInstance: {fileID: 358831469}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1457373058 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: fe11ee702afc6394490e90c1a626cacc, type: 3}
@@ -91707,7 +91786,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1046387193}
     m_Modifications:
     - target: {fileID: 3353219152928045908, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_Name
@@ -91715,15 +91794,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.9467468
+      value: -4.085047
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -15.064191
+      value: 6.5903788
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.8233406
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalRotation.w
@@ -91758,9 +91837,19 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: puzzleRef
+      value: 
+      objectReference: {fileID: 1046387192}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: InterfaceRef
       value: 
       objectReference: {fileID: 1509131347}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: magicDialogue
+      value: A burst of flame shoots through the pillar, but nothing happens.|The
+        wind surges through the pillar, lighting it up happens.|The light penetrates
+        through, but nothing happens.
+      objectReference: {fileID: 0}
     - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: actionDialogue
       value: This pillar seems to be carved with emblems of wind.|"..."|You try to
@@ -112223,7 +112312,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1046387193}
     m_Modifications:
     - target: {fileID: 3353219152928045908, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_Name
@@ -112231,15 +112320,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.1561127
+      value: -1.0850465
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -15.738725
+      value: 6.5903788
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.8233406
       objectReference: {fileID: 0}
     - target: {fileID: 5601645246998204005, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: m_LocalRotation.w
@@ -112274,9 +112363,25 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: puzzleRef
+      value: 
+      objectReference: {fileID: 1046387192}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: InterfaceRef
       value: 
       objectReference: {fileID: 1509131347}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: magicDialogue
+      value: A burst of flame shoots through the pillar, but nothing happens.|The
+        wind surges in, but does nothing happens.|The light penetrates through, activating
+        the pillar.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
+      propertyPath: actionDialogue
+      value: This pillar seems to be carved with emblems of light.|"..."|You try
+        to knock on the pillar and move it around, but it remains firmly stamped
+        to the ground.
+      objectReference: {fileID: 0}
     - target: {fileID: 7914452954868401342, guid: ddadea32d93bf344b87c44f5bfc68026, type: 3}
       propertyPath: initialDialogue
       value: This pillar sits still, unmoving, unchanged.|This pillar sits still,
@@ -120056,11 +120161,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7410662967164770048, guid: 544a3c86de509da4b9598ab0f0fc1ae3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 44
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7410662967164770048, guid: 544a3c86de509da4b9598ab0f0fc1ae3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 20
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7410662967164770048, guid: 544a3c86de509da4b9598ab0f0fc1ae3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -120376,6 +120481,4 @@ SceneRoots:
   - {fileID: 74593463}
   - {fileID: 1457871817}
   - {fileID: 793439464}
-  - {fileID: 358831469}
-  - {fileID: 1458928755}
-  - {fileID: 1947911133}
+  - {fileID: 1046387193}
