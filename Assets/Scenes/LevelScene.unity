@@ -20551,10 +20551,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4278190335
+    rgba: 4294967040
   defaultColor:
     serializedVersion: 2
-    rgba: 255
+    rgba: 16776960
   glyphRef: {fileID: 169940705}
 --- !u!1001 &170012617
 PrefabInstance:
@@ -61785,7 +61785,7 @@ TilemapRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: fcbaf49f02b04e34b85548ffaf95b19b, type: 2}
+  - {fileID: 2100000, guid: cc4f92fb37d82d244b5b4b78787475e5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -115618,10 +115618,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4278956287
+    rgba: 4279343615
   defaultColor:
     serializedVersion: 2
-    rgba: 766207
+    rgba: 1153535
   glyphRef: {fileID: 581111989}
 --- !u!61 &581111992
 BoxCollider2D:
@@ -128812,7 +128812,7 @@ MonoBehaviour:
     there knows how to open it|You check the lock
   puzzleManager: {fileID: 1800679234}
   obstacleRef: {fileID: 420775925}
-  solutionCode: 000
+  solutionCode: 826
   lockSolved: 0
 --- !u!61 &697777755
 BoxCollider2D:
@@ -132164,6 +132164,83 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
   m_PrefabInstance: {fileID: 724227616}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &724490161
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: HPImage
+      value: 
+      objectReference: {fileID: 1002348504}
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: MPImage
+      value: 
+      objectReference: {fileID: 451300422}
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: InterfaceRef
+      value: 
+      objectReference: {fileID: 1509131347}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_Name
+      value: Ghoul (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_TagString
+      value: Infected
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -22
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
 --- !u!1001 &724815199
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -142430,7 +142507,7 @@ MonoBehaviour:
     there knows how to open it|You check the lock
   puzzleManager: {fileID: 1800679234}
   obstacleRef: {fileID: 1432118042}
-  solutionCode: 000
+  solutionCode: 174
   lockSolved: 0
 --- !u!61 &804785540
 BoxCollider2D:
@@ -157165,11 +157242,10 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 581111990}
   - {fileID: 1922729027}
-  - {fileID: 169940706}
-  - {fileID: 1044588539}
+  - {fileID: 581111990}
   - {fileID: 1790397383}
+  - {fileID: 169940706}
   m_Father: {fileID: 1610355372}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &892497783 stripped
@@ -173503,160 +173579,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4608259136516538565, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
   m_PrefabInstance: {fileID: 21089118}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1044588537
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1044588539}
-  - component: {fileID: 1044588538}
-  - component: {fileID: 1044588541}
-  - component: {fileID: 1044588540}
-  m_Layer: 0
-  m_Name: Numbers_5
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!212 &1044588538
-SpriteRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1044588537}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 1632329135
-  m_SortingLayer: -1
-  m_SortingOrder: 0
-  m_Sprite: {fileID: -488263318, guid: 98166858f7e9ae947aec7cfae46b2dca, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 0.5345455, y: 1.0036364}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
-  m_SpriteSortPoint: 0
---- !u!4 &1044588539
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1044588537}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.492306, y: 2.1440754, z: 0.8602252}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 891575999}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1044588540
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1044588537}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da9f63f5a0f5a144daef3c7022f452b0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  solvedColor:
-    serializedVersion: 2
-    rgba: 4294901933
-  defaultColor:
-    serializedVersion: 2
-    rgba: 16711854
-  glyphRef: {fileID: 1044588538}
---- !u!61 &1044588541
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1044588537}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.5345455, y: 1.0036364}
-    newSize: {x: 0.5345455, y: 1.0036364}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.5345455, y: 1.0036364}
-  m_EdgeRadius: 0
 --- !u!1001 &1044667701
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -226776,6 +226698,14 @@ PrefabInstance:
       value: 0.47058824
       objectReference: {fileID: 0}
     - target: {fileID: 4458963022668494214, guid: 52ee6887f43f33d4ebcb63047075df7b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4458963022668494214, guid: 52ee6887f43f33d4ebcb63047075df7b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4458963022668494214, guid: 52ee6887f43f33d4ebcb63047075df7b, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
@@ -229441,6 +229371,7 @@ MonoBehaviour:
   textBoxGroup: {fileID: 1804507304}
   menuControl: {fileID: 1256055111}
   lockUI: {fileID: 968544608}
+  lockSlots: {fileID: 104307663}
   sliderBox: {fileID: 210855257}
   radialMenu: {fileID: 1509131345}
   HPImageRef: {fileID: 1002348504}
@@ -231635,7 +231566,7 @@ MonoBehaviour:
     there knows how to open it|You check the lock
   puzzleManager: {fileID: 1800679234}
   obstacleRef: {fileID: 1084576338}
-  solutionCode: 000
+  solutionCode: 427
   lockSolved: 0
 --- !u!61 &1526307848
 BoxCollider2D:
@@ -234319,10 +234250,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4282945846
+    rgba: 4278190335
   defaultColor:
     serializedVersion: 2
-    rgba: 4282945846
+    rgba: 4278190335
   glyphRef: {fileID: 1133834156}
 --- !u!114 &1543347607
 MonoBehaviour:
@@ -234338,10 +234269,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4282945846
+    rgba: 4278255360
   defaultColor:
     serializedVersion: 2
-    rgba: 4282945846
+    rgba: 4278255360
   glyphRef: {fileID: 40192523}
 --- !u!114 &1543347608
 MonoBehaviour:
@@ -234357,10 +234288,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4282945590
+    rgba: 4294901760
   defaultColor:
     serializedVersion: 2
-    rgba: 4282945846
+    rgba: 4294901760
   glyphRef: {fileID: 896943786}
 --- !u!4 &1543347609
 Transform:
@@ -243058,11 +242989,11 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2142361097}
   - {fileID: 804785538}
+  - {fileID: 2142361097}
   - {fileID: 1526307846}
-  - {fileID: 891575999}
   - {fileID: 697777757}
+  - {fileID: 891575999}
   m_Father: {fileID: 274469704}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1610667422
@@ -257581,150 +257512,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c66709159f1467d45b9fc0d27bedb80a, type: 3}
---- !u!1001 &1731303652
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1234981676839070294, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_EdgeRadius
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_Name
-      value: Rat-Enemy-Temp_0 (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_TagString
-      value: Rat
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: HP
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: MP
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: damage
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: InterfaceRef
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: fightDialogue
-      value: You strike the rat for|You strike the rat for|You strike the rat for
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: magicDialogue
-      value: You blast the rat with [GENERIC MAGIC] for|You blast the rat with [GENERIC
-        MAGIC] for|You blast the rat with [GENERIC MAGIC] for
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: actionDialogue
-      value: This is a rat (that may or may not be infected with the bubonic plague).|*squeak
-        squeak*|I don't know what you're trying to do, but it clearly didn't work.
-      objectReference: {fileID: 0}
-    - target: {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: initialDialogue
-      value: '*squeak squeak*'
-      objectReference: {fileID: 0}
-    - target: {fileID: 8033891244443224388, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -30
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -7
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494686661686833352, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 6588026182225333482, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 1731303654}
-  m_SourcePrefab: {fileID: 100100000, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
---- !u!1 &1731303653 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1656671497037354275, guid: b8cd9fe99537d1c469a2fa151ee01716, type: 3}
-  m_PrefabInstance: {fileID: 1731303652}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1731303654
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1731303653}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d5c2b64ec621a9c4799cd377df4b9128, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  InterfaceRef: {fileID: 1509131347}
-  collider: {fileID: 0}
-  mask:
-    serializedVersion: 2
-    m_Bits: 0
-  initialDialogue: Do you know how to get to Long Island?
-  fightDialogue: You strike the rat for|You strike the rat for|You strike the rat
-    for
-  magicDialogue: You blast the rat with [GENERIC MAGIC] for|You blast the rat with
-    [GENERIC MAGIC] for|You blast the rat with [GENERIC MAGIC] for
-  actionDialogue: This is a rat (that may or may not be infected with the bubonic
-    plague).|*squeak squeak*|I don't know what you're trying to do, but it clearly
-    didn't work.
-  HPImage: {fileID: 1002348504}
-  MPImage: {fileID: 451300422}
-  HP: 10
-  MP: 0
-  MaxHP: 10
-  MaxMP: 1
-  damage: 2
 --- !u!1001 &1731601435
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -264809,7 +264596,7 @@ Transform:
   m_GameObject: {fileID: 1790397381}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.5, y: 3, z: 0.8602252}
+  m_LocalPosition: {x: 4, y: 6, z: 0.8602252}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -264875,10 +264662,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4278845184
+    rgba: 4278255615
   defaultColor:
     serializedVersion: 2
-    rgba: 720640
+    rgba: 65535
   glyphRef: {fileID: 1790397382}
 --- !u!1001 &1791813082
 PrefabInstance:
@@ -280902,10 +280689,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   solvedColor:
     serializedVersion: 2
-    rgba: 4294916096
+    rgba: 4294901926
   defaultColor:
     serializedVersion: 2
-    rgba: 16726016
+    rgba: 16711846
   glyphRef: {fileID: 1922729026}
 --- !u!61 &1922729029
 BoxCollider2D:
@@ -308161,7 +307948,7 @@ MonoBehaviour:
     there knows how to open it|You check the lock
   puzzleManager: {fileID: 1800679234}
   obstacleRef: {fileID: 322780509}
-  solutionCode: 000
+  solutionCode: 314
   lockSolved: 0
 --- !u!61 &2142361099
 BoxCollider2D:
@@ -309175,6 +308962,83 @@ MonoBehaviour:
   MaxHP: 10
   MaxMP: 1
   damage: 2
+--- !u!1001 &8319497107749439349
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: HPImage
+      value: 
+      objectReference: {fileID: 1002348504}
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: MPImage
+      value: 
+      objectReference: {fileID: 451300422}
+    - target: {fileID: 718393033746958884, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: InterfaceRef
+      value: 
+      objectReference: {fileID: 1509131347}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_Name
+      value: Ghoul
+      objectReference: {fileID: 0}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6048288099338051640, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_TagString
+      value: Infected
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -30
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8733007032285958108, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7f44b8b088875ab4892aac14f85ecf06, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -309183,7 +309047,6 @@ SceneRoots:
   - {fileID: 2852567356210660794}
   - {fileID: 8313517189232229356}
   - {fileID: 1066073933}
-  - {fileID: 1731303652}
   - {fileID: 870656824}
   - {fileID: 131148307895654598}
   - {fileID: 1180333403}
@@ -309203,3 +309066,5 @@ SceneRoots:
   - {fileID: 1004973018}
   - {fileID: 1729161549}
   - {fileID: 70083030}
+  - {fileID: 8319497107749439349}
+  - {fileID: 724490161}

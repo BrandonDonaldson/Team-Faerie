@@ -22,6 +22,7 @@ public class UIEvent : MonoBehaviour
     [SerializeField] GameObject textBoxGroup;
     [SerializeField] GameObject menuControl;
     [SerializeField] public GameObject lockUI;
+    [SerializeField] GameObject lockSlots;
     [SerializeField] GameObject sliderBox;
     [SerializeField] GameObject radialMenu;
     //[SerializeField] Slider HPImageRef;
@@ -219,6 +220,17 @@ public class UIEvent : MonoBehaviour
                     buttonList[6].interactable = !targetObject.GetComponent<BoxResetter>().puzzleManager.solved;
                     sliderBox.SetActive(false);
                     break;
+
+                case "Infected":
+                    buttonList[0].interactable = true;
+                    buttonList[1].interactable = true;
+                    buttonList[2].interactable = true;
+                    buttonList[3].interactable = true;
+                    buttonList[4].interactable = true;
+                    buttonList[5].interactable = true;
+                    buttonList[6].interactable = true;
+                    sliderBox.SetActive(true);
+                    break;
             }
         }
         else
@@ -278,6 +290,10 @@ public class UIEvent : MonoBehaviour
 
                 case "BoxResetter":
                     targetObject.GetComponent<BoxResetter>().ReturnResult(category, choice);
+                    break;
+
+                case "Infected":
+                    targetObject.GetComponent<Infected>().ReturnResult(category, choice);
                     break;
             }
         }
@@ -452,16 +468,64 @@ public class UIEvent : MonoBehaviour
     /// </summary>
     public void ToggleLock()
     {
-        if (!lockUI.active)
+        if (!lockUI.activeSelf)
         {
             lockUI.SetActive(true);
             menuControl.SetActive(false);
+            ChangeTextColor();
         }
         else
         {
             lockUI.SetActive(false);
             menuControl.SetActive(true);
             category = MenuState.Top;
+        }
+    }
+
+    public void ChangeTextColor()
+    {
+        string solution = targetObject.GetComponent<Lock>().solutionCode;
+        Debug.Log("Changing color to solution " + solution);
+
+        TextMeshProUGUI[] textList = lockSlots.GetComponentsInChildren<TextMeshProUGUI>();
+
+        for (int i = 0; i < 3; i++)
+        {
+            textList[3*i].color = DetermineColor(solution[i].ToString());
+            Debug.Log("Color changed for slot " + i);
+        }
+    }
+
+    Color32 DetermineColor(string code)
+    {
+        switch(code)
+        {
+            case "1":
+                return new Color32(0, 255, 0, 255);
+
+            case "2":
+                return new Color32(255, 255, 0, 255);
+
+            case "3":
+                return new Color32(166, 0, 255, 255);
+
+            case "4":
+                return new Color32(255, 153, 17, 255);
+
+            case "5": 
+                return new Color32(255, 0, 166, 255);
+
+            case "6":
+                return new Color32(255, 0, 0, 255);
+
+            case "7":
+                return new Color32(0, 0, 255, 255);
+
+            case "8":
+                return new Color32(0, 255, 255, 255);
+
+            default:
+                return new Color32(255, 255, 255, 255);
         }
     }
     #endregion

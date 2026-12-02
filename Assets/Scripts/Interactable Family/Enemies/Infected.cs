@@ -22,7 +22,7 @@ public class Infected : Enemy
         // Checks for Incoming Damage
         if (category == MenuState.Fight || category == MenuState.Magic)
         {
-            int incomingDamage = InterfaceRef.DealDamage("rat", category, action);
+            int incomingDamage = InterfaceRef.DealDamage("infected", category, action);
             InterfaceRef.ExtendText(" " + incomingDamage + " damage!");
             HP -= incomingDamage;
         }
@@ -43,7 +43,7 @@ public class Infected : Enemy
             int rolledDamage = UnityEngine.Random.Range(damage - 2, damage + 2);
             InterfaceRef.TakeDamage(rolledDamage);
 
-            string damageText = "\n\nThe rat bites back for " + rolledDamage + " damage!";
+            string damageText = "\n\nThe ghoul slashes him back for " + rolledDamage + " damage!";
             if (rolledDamage > 2)
             {
                 damageText += " YEOWCH!";
@@ -56,7 +56,7 @@ public class Infected : Enemy
         }
         else
         {
-            InterfaceRef.ExtendText("\n\nThe rat falls over, convulsing, before [GENERIC GRAPHIC DEATH].");
+            InterfaceRef.ExtendText("\n\nThe ghoul falls over, limp and lifeless, before [GENERIC GRAPHIC DEATH].");
             Offload();
         }
     }
