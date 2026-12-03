@@ -56,7 +56,7 @@ public class Infected : Enemy
         }
         else
         {
-            InterfaceRef.ExtendText("\n\nThe ghoul falls over, limp and lifeless, before [GENERIC GRAPHIC DEATH].");
+            InterfaceRef.ExtendText("\n\nThe ghoul falls over, limp and lifeless, before vanishing into nothingness.");
             Offload();
         }
     }

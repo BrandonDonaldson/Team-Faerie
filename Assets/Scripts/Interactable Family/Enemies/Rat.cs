@@ -57,7 +57,7 @@ public class Rat : Enemy
         }
         else
         {
-            InterfaceRef.ExtendText("\n\nThe rat falls over, convulsing, before [GENERIC GRAPHIC DEATH].");
+            InterfaceRef.ExtendText("\n\nThe rat falls over, convulsing, before fading away.");
             Offload();
         }
     }
