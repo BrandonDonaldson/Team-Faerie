@@ -11,6 +11,6 @@ public class SceneMana : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
-        Debug.Log("The Gama is ending");
+        Debug.Log("The Game is ending");
     }
 }

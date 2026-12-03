@@ -231,6 +231,17 @@ public class UIEvent : MonoBehaviour
                     buttonList[6].interactable = true;
                     sliderBox.SetActive(true);
                     break;
+
+                case "WinStatue":
+                    buttonList[0].interactable = false;
+                    buttonList[1].interactable = false;
+                    buttonList[2].interactable = false;
+                    buttonList[3].interactable = false;
+                    buttonList[4].interactable = true;
+                    buttonList[5].interactable = true;
+                    buttonList[6].interactable = true;
+                    sliderBox.SetActive(false);
+                    break;
             }
         }
         else
@@ -294,6 +305,10 @@ public class UIEvent : MonoBehaviour
 
                 case "Infected":
                     targetObject.GetComponent<Infected>().ReturnResult(category, choice);
+                    break;
+
+                case "WinStatue":
+                    targetObject.GetComponent<WinStatue>().ReturnResult(category, choice);
                     break;
             }
         }

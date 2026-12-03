@@ -15,6 +15,7 @@ TagManager:
   - MovingBox
   - BoxResetter
   - Infected
+  - WinStatue
   layers:
   - Default
   - TransparentFX
